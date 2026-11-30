@@ -243,6 +243,12 @@
       "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/7091697dcbd7fbdc8cd5.dat"
     },
     {
+      "path": "mods/deathcorededsafio-1.0.6-forge-1.20.1.jar",
+      "sha1": "09a2f52e669e6ef42a42ecd394bef9e5a2823fc1",
+      "size": 5575946,
+      "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/ac4b1133121db6c8d005.dat"
+    },
+    {
       "path": "mods/deathcoremod-1.0.0-forge-1.20.1.jar",
       "sha1": "722e12cf112ba3085aa4747aed67fef073be4319",
       "size": 315130,

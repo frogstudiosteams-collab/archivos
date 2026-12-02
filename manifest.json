@@ -285,6 +285,12 @@
       "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/ee5e3315f685e44bc283.dat"
     },
     {
+      "path": "mods/deathcoresounds2-1.0.0.jar",
+      "sha1": "26f88b341518abb385cd12ba7c50c7df15adc2db",
+      "size": 92397230,
+      "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/11983494bdfe96a5f0ed.dat"
+    },
+    {
       "path": "mods/desafio-1.0.0.jar",
       "sha1": "f3eff244b5dbfc1ba6e18ca98c7ed3602c34d113",
       "size": 2703392,
@@ -363,6 +369,12 @@
       "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/fd15246622f4ebdc6386.dat"
     },
     {
+      "path": "mods/gulag-1.0.0.jar",
+      "sha1": "1e006205e00b93cb757d8dd78c0eedc19ebc07fb",
+      "size": 66329,
+      "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/6ea2682691e1e838fe26.dat"
+    },
+    {
       "path": "mods/hermandad-1.0.0.jar",
       "sha1": "74abf30e5649aebb5038fa7d31224398c7776dfd",
       "size": 115337,
@@ -435,10 +447,10 @@
       "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/7ac4b79c1521bed6a3dc.dat"
     },
     {
-      "path": "mods/navesdeathcore-1.6.2.jar",
-      "sha1": "55b7568d38503153a4248af1b5b669a1b09ea00c",
-      "size": 2313648,
-      "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/d06f4ca5b482219a0645.dat"
+      "path": "mods/navesdeathcore-1.6.3.jar",
+      "sha1": "6349b715b48d05f4cd4f7afeb258ac2c76984c7b",
+      "size": 2313656,
+      "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/852f8f84952bf0c2d51b.dat"
     },
     {
       "path": "mods/nutria-1.0.0.jar",
@@ -475,6 +487,12 @@
       "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a",
       "size": 713454,
       "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/687576a0ff39456b588c.dat"
+    },
+    {
+      "path": "mods/repairanvil-1.20.1-1.0.0.jar",
+      "sha1": "f98607414b07e706917576be9bdf94e03db72337",
+      "size": 7305,
+      "remote": "https://github.com/frogstudiosteams-collab/archivos/releases/download/mods-v1/4a761ddbc101b69af9d4.dat"
     },
     {
       "path": "mods/revilmoments-1.2.2.jar",
